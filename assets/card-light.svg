@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 172" role="img" aria-labelledby="t">
+<title id="t">Security advisory GHSA-6932-rfw2-j286, high severity: heap buffer overflow in libOSDP, reported by fernandogzp, fixed</title>
+<rect x="1" y="1" width="878" height="170" rx="12" fill="#fbfaf7" stroke="#d5d1c6"/>
+<rect x="26" y="24" width="58" height="26" rx="13" fill="#c2410c"/><text x="55" y="42" text-anchor="middle" font-family="-apple-system,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#fbfaf7">High</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#5d6664"><text x="100" y="42">GHSA-6932-rfw2-j286</text><text x="300" y="42">published Oct 17, 2026</text>
+<text x="26" y="146">osdp-dev/libosdp</text><text x="200" y="146">reporter: fernandogzp</text><text x="420" y="146">fixed</text></g>
+<text x="26" y="84" font-family="-apple-system,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#1b1e1f">Heap-buffer-overflow WRITE in OSDP framer via crafted packet length</text>
+<rect x="26" y="104" width="828" height="7" rx="3.5" fill="#d5d1c6"/><rect x="26" y="104" width="646" height="7" rx="3.5" fill="#c2410c"/>
+</svg>

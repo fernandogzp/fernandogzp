@@ -1,0 +1,339 @@
+{
+  "about": "Every claim on this profile, with its proof. check.py reads this file, and the page is built only if it passes. status is one of: public (a URL anyone can open), on_request (real and private; 'show' says what I can show), pending (in coordinated disclosure; no details yet).",
+  "summary": [
+    {
+      "text": "I run a production multi-agent platform by myself.",
+      "proof": {
+        "status": "on_request",
+        "show": "30 minutes, screen-shared, on the live system"
+      }
+    },
+    {
+      "text": "It builds, tests and secures software that real organizations use.",
+      "proof": {
+        "status": "on_request",
+        "show": "references on request; client names are not published"
+      }
+    }
+  ],
+  "what_i_run": [
+    {
+      "text": "Agents write and change the software. A second agent checks each change, and a person approves the release.",
+      "proof": {
+        "status": "on_request",
+        "show": "a change going through that path, live"
+      }
+    },
+    {
+      "text": "Agents reach their tools through one gateway. A new or changed tool stays blocked until a person approves it.",
+      "proof": {
+        "status": "on_request",
+        "show": "the gateway holding a tool, live"
+      }
+    },
+    {
+      "text": "Memory comes from five sources that are merged on every turn and tested every week against known answers.",
+      "proof": {
+        "status": "on_request",
+        "show": "a live turn, and the weekly test's output"
+      }
+    },
+    {
+      "text": "Mistakes that have already happened are written as rules that stop a command before it runs.",
+      "proof": {
+        "status": "on_request",
+        "show": "the rule file and its self-test"
+      }
+    }
+  ],
+  "public_proof": [
+    {
+      "text": "I reported a heap buffer overflow in libOSDP, the open-source library for a door-access protocol. The maintainer fixed it and published the advisory with credit.",
+      "proof": {
+        "status": "public",
+        "url": "https://github.com/osdp-dev/libosdp/security/advisories/GHSA-6932-rfw2-j286"
+      }
+    },
+    {
+      "text": "Three more reports in two other open-source libraries are in coordinated disclosure, so I can't describe them yet.",
+      "proof": {
+        "status": "pending",
+        "note": "no identifiers until the maintainers publish"
+      }
+    },
+    {
+      "text": "A paper from my chemical engineering thesis, written inside a copper smelter, was published by Springer in 2025.",
+      "proof": {
+        "status": "public",
+        "url": "https://doi.org/10.1007/978-3-032-00102-3_224"
+      }
+    }
+  ],
+  "background": [
+    {
+      "text": "I trained as a chemical engineer and wrote my thesis inside a copper smelter. That work became a paper, published by Springer in 2025.",
+      "proof": {
+        "status": "public",
+        "url": "https://doi.org/10.1007/978-3-032-00102-3_224"
+      }
+    },
+    {
+      "text": "Today I build and run AI systems from Concepción, Chile.",
+      "proof": {
+        "status": "on_request",
+        "show": "30 minutes, screen-shared, on the live system"
+      }
+    }
+  ],
+  "on_request": [
+    {
+      "text": "Anthropic approved me into its Cyber Verification Program in July 2026.",
+      "proof": {
+        "status": "on_request",
+        "show": "the approval message"
+      }
+    }
+  ],
+  "sheet": [
+    {
+      "id": "p_ticket",
+      "text": "The scope and the files it may touch are written first.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "p_agent",
+      "text": "The agent works in its own copy of the repository.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "p_checks",
+      "text": "Lint, parsing, secret shapes and conflict markers.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "p_tests",
+      "text": "The full suite runs at night, in a throwaway copy with no network.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "p_verifier",
+      "text": "A second agent that did not write the change.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "p_person",
+      "text": "A person approves every release.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "p_turn",
+      "text": "After a deploy, the running system itself is checked.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "p_watch",
+      "text": "Then the monitors take over.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "p_guard",
+      "text": "GUARD RULES: a hook runs before every command and file edit, and answers deny, ask or warn.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "a1",
+      "text": "Five sources: facts, documents (qmd), conversation history (LCM), a vector index and a wiki.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "a2",
+      "text": "They are merged and reranked on every turn, inside a fixed time budget.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "a3",
+      "text": "Recall is tested every week against questions with known answers.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "a4",
+      "text": "A watcher alerts when one source stops answering.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "a5",
+      "text": "Conversation records are copied offsite every hour and never deleted.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "b1",
+      "text": "Every tool server sits behind one MCP gateway, with a profile per agent. Unknown callers are refused.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "b2",
+      "text": "A new tool, or one whose description changed, is held until a person enables it.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "b3",
+      "text": "Each tool server runs sandboxed, under firejail or in its own container.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "b4",
+      "text": "Code execution and the security lab run under gVisor. The lab has no network.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "b5",
+      "text": "The browser for untrusted pages runs in its own container and reaches only the public internet.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "c1",
+      "text": "The hook covers shell commands, file reads and file edits.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "c2",
+      "text": "For agents running with no person present, ask becomes deny.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "c3",
+      "text": "Every rule carries examples that must be blocked and examples that must pass. The set is tested as a whole.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "c4",
+      "text": "When a new mistake happens, it becomes a rule.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "c5",
+      "text": "Heavy jobs wait in one queue for the whole machine, under a memory cap.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "d1",
+      "text": "A decision an agent cannot take is pushed to my phone and stays open until I answer.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "d2",
+      "text": "Monitors page me on a failed service, a stalled gateway, a full disk or a lost provider login.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "d3",
+      "text": "Wazuh for host events, Suricata on the network, and a weekly scan of the server from outside.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "d4",
+      "text": "Backups go offsite every day and are verified by size and hash. A restore drill runs every month.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "n1",
+      "text": "One operator.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    },
+    {
+      "id": "n2",
+      "text": "Client names and internal addresses are not on this sheet.",
+      "proof": {
+        "status": "on_request",
+        "show": "the live system, screen-shared"
+      }
+    }
+  ]
+}

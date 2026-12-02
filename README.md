@@ -1,135 +1,148 @@
-<div align="center">
-
-<img src="assets/hero.gif" alt="Fernando Gutiérrez Pardo — AI Systems Engineer · agent infrastructure, retrieval, LLM ops" width="100%">
-
-<sub><b>AI Systems Engineer</b> · Agentic AI &amp; LLM infrastructure · RAG &amp; retrieval · model routing · evals &nbsp;—&nbsp; Chemical Engineer, Universidad de Concepción</sub>
-
-<sub><a href="https://reflejo.ai"><img src="https://img.shields.io/badge/Web-reflejo.ai-C0392B?style=flat-square&labelColor=0b0b0f" alt="reflejo.ai"></a> &nbsp; <img src="https://img.shields.io/badge/Anthropic%20Cyber%20Verification%20Program-approved%20Jul%202026-C0392B?style=flat-square&labelColor=0b0b0f" alt="Anthropic Cyber Verification Program — approved July 2026"></sub>
-
-<sub>Open to <b>remote</b> AI / agent-infrastructure and AI-security roles &nbsp;·&nbsp; <a href="mailto:reflejo@reflejo.ai">reflejo@reflejo.ai</a></sub>
-
-</div>
-
-<br>
-
-## Everything drifts. I build agent systems that hold setpoint.
-
-I studied chemical engineering before I ever shipped production software. Nobody says *"it worked in the demo"* about a reactor — it's at temperature or it isn't, and something is always drifting. I run agent infrastructure on that reflex: instrument everything, alarm only what matters, and treat "up" as a measurement, not a mood. The interesting problems start *after* the prototype works.
-
-Today that means running a production multi-agent platform alone: memory and retrieval, LLM orchestration, model routing across frontier APIs and local GPU inference, context engineering, MCP. Inside a security perimeter I also built. The industry word for all of it is agentic AI; the daily work is evals, observability, and security engineering, and most of that work is unglamorous. When it breaks, there is no escalation path. There's me.
-
-### <img src="https://img.shields.io/badge/-C0392B?style=flat-square" height="13"> &nbsp;Field notes from production
-
-- **Memory is a fusion problem, not a search problem.** One vector store will hand you the wrong thing with total confidence; five disagreeing sources, ranked, rarely do.
-- **The hard part of autonomy is the escape hatch, not the happy path.** An agent that can't hand a decision back to a human will either stall or guess — and both cost more than asking.
-- **The easiest metric to read is usually the one that's lying.** I once watched a dashboard report *"0 blocked"* while the edge quietly ate 400 requests. Model the truth from raw events, not the convenient rollup.
-- **An alert you can ignore is already broken.** Most of reliability is *deleting* pages, not adding them.
-- **Recovery is a skill** (ask me about the 432k-vector recovery). Not needing it twice is the job.
-
-<details>
-<summary>&nbsp;<i>the one war story I'll tell unprompted</i></summary>
-<br>
-
-A cleanup job deleted the store backing a live vector index — 432,000 embeddings, no recent-enough backup. But the serving process still had the file open, so the kernel hadn't freed the bytes — they were still reachable through `/proc/<pid>/fd`. I froze writes, streamed the deleted file back out through the process's own file descriptor, checked integrity, and re-pointed the service. Zero vectors lost; nothing downstream noticed. Then I built the offsite backups and the guardrail so it can't matter again. That second part is the actual job.
-
-</details>
-
-### <img src="https://img.shields.io/badge/-C0392B?style=flat-square" height="13"> &nbsp;Open problems on the bench
-
-Vector search that stays fast after the corpus outgrows RAM &nbsp;·&nbsp; cheap local models and frontier inference in one loop without the seams showing &nbsp;·&nbsp; memory for long-running agents that doesn't quietly rot &nbsp;·&nbsp; the unglamorous LLMOps layer that turns an agent *demo* into an agent *system*.
-
-### <img src="https://img.shields.io/badge/-C0392B?style=flat-square" height="13"> &nbsp;One vector, no pivots
-
-Six years of chemical engineering — *Ingeniero Civil Químico*, Universidad de Concepción — and a thesis written inside a **CODELCO** copper smelter: how As₂O₃ / Sb₂O₃ accretions form in an electrostatic precipitator, thermodynamic modeling against real plant data, XRD / SEM-EDS characterization. Springer published it ([*12th International Copper Conference*, 2025](https://doi.org/10.1007/978-3-032-00102-3_224)). That is where the instincts were installed: mass-and-energy balances, transport, process control, failure modes. None of it was about software. All of it turned out to be.
-
-Then software, then the platform. Because Reflejo is a registered security firm, security engineering was never a layer added at the end — it is the practice, and it runs in both directions. *Defense:* a self-hosted Wazuh SIEM I actually read, a zero-trust mesh between every service, ATT&CK-mapped detection engineering, OSINT when a question needs it. *Offense, in a private lab I run:* red-team and vulnerability-assessment exercises, tooling I wrote myself, SAST in CI, CTFs on Fluid Attacks to stay honest.
-
-What I care about most sits where the two halves meet — **AI red teaming and LLM security**: adversarial testing, prompt-injection and jailbreak / refusal evals, capability elicitation, guardrails for the agents I ship. Purple team as a posture, not an annual audit.
-
-In July 2026 Anthropic's Safeguards team reviewed that work and approved me into their **Cyber Verification Program**, the vetting that unlocks dual-use offensive security on their platform for an organization. It is an authorization, not a certificate — worth saying plainly, because *trust me, I'm one of the good ones* is precisely the claim you cannot make about yourself.
-
-The newest work is where the whole line was pointing: **reflejo-cfd**, GPU reacting-flow CFD built on physics-informed neural networks. Reacting flows, thermodynamics, transport — the physics I trained on, finally in the same loop as the ML I run. Same engineering. The reactor keeps changing.
-
-### <img src="https://img.shields.io/badge/-C0392B?style=flat-square" height="13"> &nbsp;Stack
-
-<sub><b>LANGUAGES</b></sub><br>
-<img src="https://cdn.simpleicons.org/python" height="34" alt="Python">
-<img src="https://cdn.simpleicons.org/typescript" height="34" alt="TypeScript">
-<img src="https://cdn.simpleicons.org/gnubash" height="34" alt="Bash">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/latex/white"><img src="https://cdn.simpleicons.org/latex" height="34" alt="LaTeX"></picture>
-
-<sub><b>AI / LLM</b></sub><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/white"><img src="https://cdn.simpleicons.org/ollama" height="34" alt="Ollama"></picture>
-<img src="https://cdn.simpleicons.org/huggingface" height="34" alt="Hugging Face">
-<img src="https://cdn.simpleicons.org/pytorch" height="34" alt="PyTorch">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/anthropic/white"><img src="https://cdn.simpleicons.org/anthropic" height="34" alt="Anthropic"></picture>
-
-<sub><b>BACKEND &amp; WEB</b></sub><br>
-<img src="https://cdn.simpleicons.org/fastapi" height="34" alt="FastAPI">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/django/white"><img src="https://cdn.simpleicons.org/django" height="34" alt="Django"></picture>
-<img src="https://cdn.simpleicons.org/nodedotjs" height="34" alt="Node.js">
-<img src="https://cdn.simpleicons.org/react" height="34" alt="React">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/white"><img src="https://cdn.simpleicons.org/nextdotjs" height="34" alt="Next.js"></picture>
-
-<sub><b>DATA</b></sub><br>
-<img src="https://cdn.simpleicons.org/postgresql" height="34" alt="PostgreSQL">
-<img src="https://cdn.simpleicons.org/redis" height="34" alt="Redis">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/sqlite/white"><img src="https://cdn.simpleicons.org/sqlite" height="34" alt="SQLite"></picture>
-
-<sub><b>INFRA &amp; OPS</b></sub><br>
-<img src="https://cdn.simpleicons.org/docker" height="34" alt="Docker">
-<img src="https://cdn.simpleicons.org/linux" height="34" alt="Linux">
-<img src="https://cdn.simpleicons.org/nginx" height="34" alt="Nginx">
-<img src="https://cdn.simpleicons.org/githubactions" height="34" alt="GitHub Actions">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="30" alt="Oracle Cloud">
-<img src="https://cdn.simpleicons.org/netdata" height="34" alt="Netdata">
-<img src="https://cdn.simpleicons.org/git" height="34" alt="Git">
-
-<sub><b>NETWORK &amp; SECURITY</b></sub><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/tailscale/white"><img src="https://cdn.simpleicons.org/tailscale" height="34" alt="Tailscale"></picture>
-<img src="https://cdn.simpleicons.org/cloudflare" height="34" alt="Cloudflare">
-<img src="https://cdn.simpleicons.org/wireshark" height="34" alt="Wireshark">
-
-<details>
-<summary><sub><b>+ concepts &amp; methods</b> &nbsp;·&nbsp; the toolkit in words</sub></summary>
-<br>
-<sub>
-<b>AI / LLM</b> &nbsp;— agentic AI · multi-agent systems · LLM orchestration · RAG &amp; hybrid retrieval · vector search · semantic search · reranking · embeddings · evals &amp; guardrails · model routing · LLM inference · GPU inference · context engineering · MCP · LLMOps · fine-tuning (QLoRA) · harness engineering · prompt engineering · llama.cpp<br>
-<b>AI security</b> &nbsp;— AI red teaming · LLM security · prompt injection · adversarial ML · jailbreak &amp; refusal evals · capability elicitation · AI safety evals · model safety evaluation<br>
-<b>Offensive</b> &nbsp;— red team · offensive security · offensive cybersecurity · ethical hacking · penetration testing · nmap · adversary emulation · vulnerability research · fuzzing · exploit development · private lab network · vulnerability assessment · SAST-in-CI<br>
-<b>Defensive · blue / purple team</b> &nbsp;— Wazuh SIEM · blue team · purple team · threat intelligence · MITRE ATT&amp;CK · detection engineering · incident response · DevSecOps · IoC analysis · SOC operations · OSINT · zero-trust · cloud / app / network security<br>
-<b>Chemical engineering &amp; physics</b> &nbsp;— thermodynamics · process control · transport phenomena · CFD · physics-informed neural networks (PINN)
-</sub>
-</details>
-
-<br>
-
-> **Most of what I build is private** — it ships to production, not to GitHub, so my green squares run ahead of my public repos. That is fair to be skeptical about, so here is an offer instead of an excuse: half an hour, screen-shared — the recall orchestrator choosing its sources on a live turn, the eval harness that gates every retrieval change, the alerts firing. Ask it anything the README can't answer.
-
-<br>
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fernandogzp/fernandogzp/output/github-snake-dark.svg">
-  <img alt="Contribution graph (includes private commits), animated nightly" src="https://raw.githubusercontent.com/fernandogzp/fernandogzp/output/github-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/poster-night.svg">
+  <img src="assets/poster-day.svg" width="100%" alt="Mountains over water, printed in four flat inks; the water moves slowly. By day in the light theme, by night in the dark one.">
 </picture>
 
-<br>
+### Fernando Gutiérrez Pardo
 
-<a href="https://linkedin.com/in/fernandogzp"><img src="https://img.shields.io/badge/LinkedIn-in%2Ffernandogzp-C0392B?style=flat-square&labelColor=0b0b0f" alt="LinkedIn"></a>
-&nbsp;
-<a href="https://doi.org/10.1007/978-3-032-00102-3_224"><img src="https://img.shields.io/badge/Publication-Springer%2C%20COPR%202025-C0392B?style=flat-square&labelColor=0b0b0f" alt="Springer publication"></a>
+AI systems engineer in Concepción, Chile. I run a production multi-agent platform by myself. It builds, tests and secures software that real organizations use. Most of that work is private, so this page says only what it can show.
 
-<sub>Chemical engineer → AI systems · Concepción, Chile · building Reflejo AI</sub>
+## What I run
 
-</div>
+<img src="assets/sheet.svg" width="100%" alt="An engineering sheet. On top, the path of a change: request, ticket, agent, cheap checks, tests, a second agent, a person, deploy, a check of what runs, and the watch; each step lights up in turn. Below, four details: memory, tools and isolation, how a rule is made, and the person and the watch.">
 
-<br>
+- Agents write and change the software. A second agent checks each change, and a person approves the release.
+- Agents reach their tools through one gateway. A new or changed tool stays blocked until a person approves it.
+- Memory comes from five sources that are merged on every turn and tested every week against known answers.
+- Mistakes that have already happened are written as rules that stop a command before it runs.
+
+Each detail of the sheet, at a size you can read:
 
 <details>
-<summary><sub><code>// colophon</code></sub></summary>
+<summary>Detail A · Memory</summary>
+<br>
+<img src="assets/detail-a.svg" width="100%" alt="Detail A: memory. The same statements are in the table of claims below.">
+</details>
 
-<sub>Written by AI, supervised by ego. I wrote the AI — it's named **Reflejo**, and a reflection is only as good as what it's pointed at.</sub>
+<details>
+<summary>Detail B · Tools and isolation</summary>
+<br>
+<img src="assets/detail-b.svg" width="100%" alt="Detail B: tools and isolation. The same statements are in the table of claims below.">
+</details>
+
+<details>
+<summary>Detail C · How a rule is made</summary>
+<br>
+<img src="assets/detail-c.svg" width="100%" alt="Detail C: how a rule is made. The same statements are in the table of claims below.">
+</details>
+
+<details>
+<summary>Detail D · The person and the watch</summary>
+<br>
+<img src="assets/detail-d.svg" width="100%" alt="Detail D: the person and the watch. The same statements are in the table of claims below.">
+</details>
+
+## Check it yourself
+
+<img src="assets/terminal.svg" width="100%" alt="A terminal with two commands and their real output. The first asks GitHub's public API for the advisory and gets back fernandogzp as reporter. The second is this repository's own check of every claim on the page.">
+
+Both commands are real, and the picture shows their output exactly as it came out. A scheduled job in this repository ([`check.yml`](.github/workflows/check.yml)) runs them again every day and redraws the picture with [`terminal.py`](terminal.py). If a proof stops answering, the picture shows the failure. The first command needs only `curl` and `jq`. The second is in this repository: every claim on this page is listed in [`claims.json`](claims.json) with its proof, and [`check.py`](check.py) checks them.
+
+<img src="assets/proof.svg" width="100%" alt="One mark for each claim on this page. Filled marks have a public proof, outlined marks are shown on request, the hatched mark is pending in coordinated disclosure. The table below lists them.">
+
+<details>
+<summary>Every claim on this page, with its proof</summary>
+<br>
+
+| # | Claim | Proof |
+|--:|---|---|
+| 1 | I run a production multi-agent platform by myself. | on request: 30 minutes, screen-shared, on the live system |
+| 2 | It builds, tests and secures software that real organizations use. | on request: references on request; client names are not published |
+| 3 | Agents write and change the software. A second agent checks each change, and a person approves the release. | on request: a change going through that path, live |
+| 4 | Agents reach their tools through one gateway. A new or changed tool stays blocked until a person approves it. | on request: the gateway holding a tool, live |
+| 5 | Memory comes from five sources that are merged on every turn and tested every week against known answers. | on request: a live turn, and the weekly test's output |
+| 6 | Mistakes that have already happened are written as rules that stop a command before it runs. | on request: the rule file and its self-test |
+| 7 | I reported a heap buffer overflow in libOSDP, the open-source library for a door-access protocol. The maintainer fixed it and published the advisory with credit. | **public**: [github.com](https://github.com/osdp-dev/libosdp/security/advisories/GHSA-6932-rfw2-j286) |
+| 8 | Three more reports in two other open-source libraries are in coordinated disclosure, so I can't describe them yet. | pending: no identifiers until the maintainers publish |
+| 9 | A paper from my chemical engineering thesis, written inside a copper smelter, was published by Springer in 2025. | **public**: [doi.org](https://doi.org/10.1007/978-3-032-00102-3_224) |
+| 10 | I trained as a chemical engineer and wrote my thesis inside a copper smelter. That work became a paper, published by Springer in 2025. | **public**: [doi.org](https://doi.org/10.1007/978-3-032-00102-3_224) |
+| 11 | Today I build and run AI systems from Concepción, Chile. | on request: 30 minutes, screen-shared, on the live system |
+| 12 | Anthropic approved me into its Cyber Verification Program in July 2026. | on request: the approval message |
+| 13 | The scope and the files it may touch are written first. | on request: the live system, screen-shared |
+| 14 | The agent works in its own copy of the repository. | on request: the live system, screen-shared |
+| 15 | Lint, parsing, secret shapes and conflict markers. | on request: the live system, screen-shared |
+| 16 | The full suite runs at night, in a throwaway copy with no network. | on request: the live system, screen-shared |
+| 17 | A second agent that did not write the change. | on request: the live system, screen-shared |
+| 18 | A person approves every release. | on request: the live system, screen-shared |
+| 19 | After a deploy, the running system itself is checked. | on request: the live system, screen-shared |
+| 20 | Then the monitors take over. | on request: the live system, screen-shared |
+| 21 | GUARD RULES: a hook runs before every command and file edit, and answers deny, ask or warn. | on request: the live system, screen-shared |
+| 22 | Five sources: facts, documents (qmd), conversation history (LCM), a vector index and a wiki. | on request: the live system, screen-shared |
+| 23 | They are merged and reranked on every turn, inside a fixed time budget. | on request: the live system, screen-shared |
+| 24 | Recall is tested every week against questions with known answers. | on request: the live system, screen-shared |
+| 25 | A watcher alerts when one source stops answering. | on request: the live system, screen-shared |
+| 26 | Conversation records are copied offsite every hour and never deleted. | on request: the live system, screen-shared |
+| 27 | Every tool server sits behind one MCP gateway, with a profile per agent. Unknown callers are refused. | on request: the live system, screen-shared |
+| 28 | A new tool, or one whose description changed, is held until a person enables it. | on request: the live system, screen-shared |
+| 29 | Each tool server runs sandboxed, under firejail or in its own container. | on request: the live system, screen-shared |
+| 30 | Code execution and the security lab run under gVisor. The lab has no network. | on request: the live system, screen-shared |
+| 31 | The browser for untrusted pages runs in its own container and reaches only the public internet. | on request: the live system, screen-shared |
+| 32 | The hook covers shell commands, file reads and file edits. | on request: the live system, screen-shared |
+| 33 | For agents running with no person present, ask becomes deny. | on request: the live system, screen-shared |
+| 34 | Every rule carries examples that must be blocked and examples that must pass. The set is tested as a whole. | on request: the live system, screen-shared |
+| 35 | When a new mistake happens, it becomes a rule. | on request: the live system, screen-shared |
+| 36 | Heavy jobs wait in one queue for the whole machine, under a memory cap. | on request: the live system, screen-shared |
+| 37 | A decision an agent cannot take is pushed to my phone and stays open until I answer. | on request: the live system, screen-shared |
+| 38 | Monitors page me on a failed service, a stalled gateway, a full disk or a lost provider login. | on request: the live system, screen-shared |
+| 39 | Wazuh for host events, Suricata on the network, and a weekly scan of the server from outside. | on request: the live system, screen-shared |
+| 40 | Backups go offsite every day and are verified by size and hash. A restore drill runs every month. | on request: the live system, screen-shared |
+| 41 | One operator. | on request: the live system, screen-shared |
+| 42 | Client names and internal addresses are not on this sheet. | on request: the live system, screen-shared |
 
 </details>
+
+<details>
+<summary>How this page is built</summary>
+<br>
+
+The text of this page is generated from `claims.json`, so it cannot say something that file does not list. The build runs `check.py` first and stops if it fails. A check that can never fail proves nothing, so each build also adds one claim with no proof, "I have 99 customers.", to a scratch copy and runs the check there. The page is built only if the check refuses it. This is what it printed the last time:
+
+```text
+$ python3 check.py; echo "exit code: $?"
+checked 2026-12-02 16:35 UTC
+claims: 42  public=3  on_request=38  pending=1
+FAIL: what_i_run[4]: no proof (status is None)
+RESULT: FAIL
+exit code: 1
+```
+
+The build script that draws the pictures runs on my machine and is not in this repository. A list of names I may not publish is checked against every file before the page is written.
+
+</details>
+
+## Public proof
+
+<a href="https://github.com/osdp-dev/libosdp/security/advisories/GHSA-6932-rfw2-j286">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
+  <img src="assets/card-light.svg" width="100%" alt="Security advisory GHSA-6932-rfw2-j286, high severity: heap buffer overflow in libOSDP, reported by fernandogzp, fixed.">
+</picture>
+</a>
+
+- I reported a heap buffer overflow in libOSDP, the open-source library for a door-access protocol. The maintainer fixed it and published the advisory with credit. [Proof](https://github.com/osdp-dev/libosdp/security/advisories/GHSA-6932-rfw2-j286).
+- Three more reports in two other open-source libraries are in coordinated disclosure, so I can't describe them yet.
+- A paper from my chemical engineering thesis, written inside a copper smelter, was published by Springer in 2025. [Proof](https://doi.org/10.1007/978-3-032-00102-3_224).
+
+## Background
+
+I trained as a chemical engineer and wrote my thesis inside a copper smelter. That work became a paper, published by Springer in 2025.
+
+Today I build and run AI systems from Concepción, Chile.
+
+## On request
+
+Half an hour, screen-shared, on the live system. Anthropic approved me into its Cyber Verification Program in July 2026.
+
+<img src="assets/engraving.png" width="100%" alt="The same mountains over water, as a line engraving in copper ink.">
+
+<p align="center"><sub>Work requests go through Reflejo AI · reflejo@reflejo.ai</sub></p>
