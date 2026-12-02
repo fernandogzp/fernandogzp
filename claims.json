@@ -110,6 +110,30 @@
         "status": "public",
         "url": "https://github.com/fernandogzp/agent-readiness"
       }
+    },
+    {
+      "name": "tailscale-serve-watch",
+      "text": "Tells you when a machine starts publishing something new through Tailscale.",
+      "proof": {
+        "status": "public",
+        "url": "https://github.com/fernandogzp/tailscale-serve-watch"
+      }
+    },
+    {
+      "name": "sudo-lineage",
+      "text": "A PAM hook that records who asked for each sudo, with secret-looking values removed.",
+      "proof": {
+        "status": "public",
+        "url": "https://github.com/fernandogzp/sudo-lineage"
+      }
+    },
+    {
+      "name": "cc-usage-sink",
+      "text": "Keeps the usage events Claude Code exports and adds them up by kind of request. Prompts and identity are dropped before they reach the disk.",
+      "proof": {
+        "status": "public",
+        "url": "https://github.com/fernandogzp/cc-usage-sink"
+      }
     }
   ],
   "background": [
