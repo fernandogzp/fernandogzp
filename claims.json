@@ -41,8 +41,9 @@
     {
       "text": "Mistakes that have already happened are written as rules that stop a command before it runs.",
       "proof": {
-        "status": "on_request",
-        "show": "the rule file and its self-test"
+        "status": "public",
+        "url": "https://github.com/fernandogzp/cc-guard",
+        "note": "the public edition of the tool I run"
       }
     }
   ],
@@ -66,6 +67,32 @@
       "proof": {
         "status": "public",
         "url": "https://doi.org/10.1007/978-3-032-00102-3_224"
+      }
+    }
+  ],
+  "tools": [
+    {
+      "name": "cc-guard",
+      "text": "Rules that stop a known mistake before a command runs. Each rule carries examples, and the set is tested before it is installed.",
+      "proof": {
+        "status": "public",
+        "url": "https://github.com/fernandogzp/cc-guard"
+      }
+    },
+    {
+      "name": "heavy",
+      "text": "One gate for heavy jobs on one machine: slots, a queue and a memory cap.",
+      "proof": {
+        "status": "public",
+        "url": "https://github.com/fernandogzp/heavy"
+      }
+    },
+    {
+      "name": "proof-profile",
+      "text": "The method of this page as a template: claims in one file, a check, and its real output.",
+      "proof": {
+        "status": "public",
+        "url": "https://github.com/fernandogzp/proof-profile"
       }
     }
   ],
@@ -163,8 +190,9 @@
       "id": "p_guard",
       "text": "GUARD RULES: a hook runs before every command and file edit, and answers deny, ask or warn.",
       "proof": {
-        "status": "on_request",
-        "show": "the live system, screen-shared"
+        "status": "public",
+        "url": "https://github.com/fernandogzp/cc-guard",
+        "note": "the public edition of the tool I run"
       }
     },
     {
@@ -251,24 +279,27 @@
       "id": "c1",
       "text": "The hook covers shell commands, file reads and file edits.",
       "proof": {
-        "status": "on_request",
-        "show": "the live system, screen-shared"
+        "status": "public",
+        "url": "https://github.com/fernandogzp/cc-guard",
+        "note": "the public edition of the tool I run"
       }
     },
     {
       "id": "c2",
       "text": "For agents running with no person present, ask becomes deny.",
       "proof": {
-        "status": "on_request",
-        "show": "the live system, screen-shared"
+        "status": "public",
+        "url": "https://github.com/fernandogzp/cc-guard",
+        "note": "the public edition of the tool I run"
       }
     },
     {
       "id": "c3",
       "text": "Every rule carries examples that must be blocked and examples that must pass. The set is tested as a whole.",
       "proof": {
-        "status": "on_request",
-        "show": "the live system, screen-shared"
+        "status": "public",
+        "url": "https://github.com/fernandogzp/cc-guard",
+        "note": "the public edition of the tool I run"
       }
     },
     {
@@ -283,8 +314,9 @@
       "id": "c5",
       "text": "Heavy jobs wait in one queue for the whole machine, under a memory cap.",
       "proof": {
-        "status": "on_request",
-        "show": "the live system, screen-shared"
+        "status": "public",
+        "url": "https://github.com/fernandogzp/heavy",
+        "note": "the public edition of the tool I run"
       }
     },
     {
