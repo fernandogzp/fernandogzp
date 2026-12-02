@@ -68,39 +68,41 @@ Both commands are real, and the picture shows their output exactly as it came ou
 | 10 | Rules that stop a known mistake before a command runs. Each rule carries examples, and the set is tested before it is installed. | **public**: [github.com](https://github.com/fernandogzp/cc-guard) |
 | 11 | One gate for heavy jobs on one machine: slots, a queue and a memory cap. | **public**: [github.com](https://github.com/fernandogzp/heavy) |
 | 12 | The method of this page as a template: claims in one file, a check, and its real output. | **public**: [github.com](https://github.com/fernandogzp/proof-profile) |
-| 13 | I trained as a chemical engineer and wrote my thesis inside a copper smelter. That work became a paper, published by Springer in 2025. | **public**: [doi.org](https://doi.org/10.1007/978-3-032-00102-3_224) |
-| 14 | Today I build and run AI systems from Concepción, Chile. | on request: 30 minutes, screen-shared, on the live system |
-| 15 | Anthropic approved me into its Cyber Verification Program in July 2026. | on request: the approval message |
-| 16 | The scope and the files it may touch are written first. | on request: the live system, screen-shared |
-| 17 | The agent works in its own copy of the repository. | on request: the live system, screen-shared |
-| 18 | Lint, parsing, secret shapes and conflict markers. | on request: the live system, screen-shared |
-| 19 | The full suite runs at night, in a throwaway copy with no network. | on request: the live system, screen-shared |
-| 20 | A second agent that did not write the change. | on request: the live system, screen-shared |
-| 21 | A person approves every release. | on request: the live system, screen-shared |
-| 22 | After a deploy, the running system itself is checked. | on request: the live system, screen-shared |
-| 23 | Then the monitors take over. | on request: the live system, screen-shared |
-| 24 | GUARD RULES: a hook runs before every command and file edit, and answers deny, ask or warn. | **public**: [github.com](https://github.com/fernandogzp/cc-guard) |
-| 25 | Five sources: facts, documents (qmd), conversation history (LCM), a vector index and a wiki. | on request: the live system, screen-shared |
-| 26 | They are merged and reranked on every turn, inside a fixed time budget. | on request: the live system, screen-shared |
-| 27 | Recall is tested every week against questions with known answers. | on request: the live system, screen-shared |
-| 28 | A watcher alerts when one source stops answering. | on request: the live system, screen-shared |
-| 29 | Conversation records are copied offsite every hour and never deleted. | on request: the live system, screen-shared |
-| 30 | Every tool server sits behind one MCP gateway, with a profile per agent. Unknown callers are refused. | on request: the live system, screen-shared |
-| 31 | A new tool, or one whose description changed, is held until a person enables it. | on request: the live system, screen-shared |
-| 32 | Each tool server runs sandboxed, under firejail or in its own container. | on request: the live system, screen-shared |
-| 33 | Code execution and the security lab run under gVisor. The lab has no network. | on request: the live system, screen-shared |
-| 34 | The browser for untrusted pages runs in its own container and reaches only the public internet. | on request: the live system, screen-shared |
-| 35 | The hook covers shell commands, file reads and file edits. | **public**: [github.com](https://github.com/fernandogzp/cc-guard) |
-| 36 | For agents running with no person present, ask becomes deny. | **public**: [github.com](https://github.com/fernandogzp/cc-guard) |
-| 37 | Every rule carries examples that must be blocked and examples that must pass. The set is tested as a whole. | **public**: [github.com](https://github.com/fernandogzp/cc-guard) |
-| 38 | When a new mistake happens, it becomes a rule. | on request: the live system, screen-shared |
-| 39 | Heavy jobs wait in one queue for the whole machine, under a memory cap. | **public**: [github.com](https://github.com/fernandogzp/heavy) |
-| 40 | A decision an agent cannot take is pushed to my phone and stays open until I answer. | on request: the live system, screen-shared |
-| 41 | Monitors page me on a failed service, a stalled gateway, a full disk or a lost provider login. | on request: the live system, screen-shared |
-| 42 | Wazuh for host events, Suricata on the network, and a weekly scan of the server from outside. | on request: the live system, screen-shared |
-| 43 | Backups go offsite every day and are verified by size and hash. A restore drill runs every month. | on request: the live system, screen-shared |
-| 44 | One operator. | on request: the live system, screen-shared |
-| 45 | Client names and internal addresses are not on this sheet. | on request: the live system, screen-shared |
+| 13 | A cheap gate for commits. It blocks only what the change adds, so old debt never stops an unrelated fix. | **public**: [github.com](https://github.com/fernandogzp/ci-fast) |
+| 14 | A read-only scorecard: can a coding agent check its own work in this repository? | **public**: [github.com](https://github.com/fernandogzp/agent-readiness) |
+| 15 | I trained as a chemical engineer and wrote my thesis inside a copper smelter. That work became a paper, published by Springer in 2025. | **public**: [doi.org](https://doi.org/10.1007/978-3-032-00102-3_224) |
+| 16 | Today I build and run AI systems from Concepción, Chile. | on request: 30 minutes, screen-shared, on the live system |
+| 17 | Anthropic approved me into its Cyber Verification Program in July 2026. | on request: the approval message |
+| 18 | The scope and the files it may touch are written first. | on request: the live system, screen-shared |
+| 19 | The agent works in its own copy of the repository. | on request: the live system, screen-shared |
+| 20 | Lint, parsing, secret shapes and conflict markers. | **public**: [github.com](https://github.com/fernandogzp/ci-fast) |
+| 21 | The full suite runs at night, in a throwaway copy with no network. | on request: the live system, screen-shared |
+| 22 | A second agent that did not write the change. | on request: the live system, screen-shared |
+| 23 | A person approves every release. | on request: the live system, screen-shared |
+| 24 | After a deploy, the running system itself is checked. | on request: the live system, screen-shared |
+| 25 | Then the monitors take over. | on request: the live system, screen-shared |
+| 26 | GUARD RULES: a hook runs before every command and file edit, and answers deny, ask or warn. | **public**: [github.com](https://github.com/fernandogzp/cc-guard) |
+| 27 | Five sources: facts, documents (qmd), conversation history (LCM), a vector index and a wiki. | on request: the live system, screen-shared |
+| 28 | They are merged and reranked on every turn, inside a fixed time budget. | on request: the live system, screen-shared |
+| 29 | Recall is tested every week against questions with known answers. | on request: the live system, screen-shared |
+| 30 | A watcher alerts when one source stops answering. | on request: the live system, screen-shared |
+| 31 | Conversation records are copied offsite every hour and never deleted. | on request: the live system, screen-shared |
+| 32 | Every tool server sits behind one MCP gateway, with a profile per agent. Unknown callers are refused. | on request: the live system, screen-shared |
+| 33 | A new tool, or one whose description changed, is held until a person enables it. | on request: the live system, screen-shared |
+| 34 | Each tool server runs sandboxed, under firejail or in its own container. | on request: the live system, screen-shared |
+| 35 | Code execution and the security lab run under gVisor. The lab has no network. | on request: the live system, screen-shared |
+| 36 | The browser for untrusted pages runs in its own container and reaches only the public internet. | on request: the live system, screen-shared |
+| 37 | The hook covers shell commands, file reads and file edits. | **public**: [github.com](https://github.com/fernandogzp/cc-guard) |
+| 38 | For agents running with no person present, ask becomes deny. | **public**: [github.com](https://github.com/fernandogzp/cc-guard) |
+| 39 | Every rule carries examples that must be blocked and examples that must pass. The set is tested as a whole. | **public**: [github.com](https://github.com/fernandogzp/cc-guard) |
+| 40 | When a new mistake happens, it becomes a rule. | on request: the live system, screen-shared |
+| 41 | Heavy jobs wait in one queue for the whole machine, under a memory cap. | **public**: [github.com](https://github.com/fernandogzp/heavy) |
+| 42 | A decision an agent cannot take is pushed to my phone and stays open until I answer. | on request: the live system, screen-shared |
+| 43 | Monitors page me on a failed service, a stalled gateway, a full disk or a lost provider login. | on request: the live system, screen-shared |
+| 44 | Wazuh for host events, Suricata on the network, and a weekly scan of the server from outside. | on request: the live system, screen-shared |
+| 45 | Backups go offsite every day and are verified by size and hash. A restore drill runs every month. | on request: the live system, screen-shared |
+| 46 | One operator. | on request: the live system, screen-shared |
+| 47 | Client names and internal addresses are not on this sheet. | on request: the live system, screen-shared |
 
 </details>
 
@@ -112,8 +114,8 @@ The text of this page is generated from `claims.json`, so it cannot say somethin
 
 ```text
 $ python3 check.py; echo "exit code: $?"
-checked 2026-12-02 17:29 UTC
-claims: 45  public=12  on_request=32  pending=1
+checked 2026-12-02 19:03 UTC
+claims: 47  public=15  on_request=31  pending=1
 FAIL: what_i_run[4]: no proof (status is None)
 RESULT: FAIL
 exit code: 1
@@ -141,6 +143,8 @@ The build script that draws the pictures runs on my machine and is not in this r
 - [**cc-guard**](https://github.com/fernandogzp/cc-guard): Rules that stop a known mistake before a command runs. Each rule carries examples, and the set is tested before it is installed.
 - [**heavy**](https://github.com/fernandogzp/heavy): One gate for heavy jobs on one machine: slots, a queue and a memory cap.
 - [**proof-profile**](https://github.com/fernandogzp/proof-profile): The method of this page as a template: claims in one file, a check, and its real output.
+- [**ci-fast**](https://github.com/fernandogzp/ci-fast): A cheap gate for commits. It blocks only what the change adds, so old debt never stops an unrelated fix.
+- [**agent-readiness**](https://github.com/fernandogzp/agent-readiness): A read-only scorecard: can a coding agent check its own work in this repository?
 
 ## Background
 

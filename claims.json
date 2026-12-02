@@ -94,6 +94,22 @@
         "status": "public",
         "url": "https://github.com/fernandogzp/proof-profile"
       }
+    },
+    {
+      "name": "ci-fast",
+      "text": "A cheap gate for commits. It blocks only what the change adds, so old debt never stops an unrelated fix.",
+      "proof": {
+        "status": "public",
+        "url": "https://github.com/fernandogzp/ci-fast"
+      }
+    },
+    {
+      "name": "agent-readiness",
+      "text": "A read-only scorecard: can a coding agent check its own work in this repository?",
+      "proof": {
+        "status": "public",
+        "url": "https://github.com/fernandogzp/agent-readiness"
+      }
     }
   ],
   "background": [
@@ -142,8 +158,9 @@
       "id": "p_checks",
       "text": "Lint, parsing, secret shapes and conflict markers.",
       "proof": {
-        "status": "on_request",
-        "show": "the live system, screen-shared"
+        "status": "public",
+        "url": "https://github.com/fernandogzp/ci-fast",
+        "note": "the public edition of the tool I run"
       }
     },
     {
