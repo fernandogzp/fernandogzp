@@ -68,6 +68,14 @@
         "status": "public",
         "url": "https://doi.org/10.1007/978-3-032-00102-3_224"
       }
+    },
+    {
+      "text": "I reported to Ubuntu that its firejail package still has a startup race that the firejail project already fixed, with a script that reproduces it. I did not find the bug; the report asks Ubuntu to carry the fix.",
+      "as_of": "2026-12-03",
+      "proof": {
+        "status": "public",
+        "url": "https://bugs.launchpad.net/ubuntu/+source/firejail/+bug/2185802"
+      }
     }
   ],
   "tools": [
