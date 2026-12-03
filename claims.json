@@ -134,6 +134,14 @@
         "status": "public",
         "url": "https://github.com/fernandogzp/cc-usage-sink"
       }
+    },
+    {
+      "name": "firejail-mount-pileup",
+      "text": "A reproducer and a workaround for a known firejail 0.9.72 race that makes every sandbox start slow. The bug was fixed upstream in 2024; Ubuntu 24.04 still ships it.",
+      "proof": {
+        "status": "public",
+        "url": "https://github.com/fernandogzp/firejail-mount-pileup"
+      }
     }
   ],
   "background": [
