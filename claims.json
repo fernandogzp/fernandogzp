@@ -141,7 +141,8 @@
       "proof": {
         "status": "public",
         "url": "https://github.com/fernandogzp/firejail-mount-pileup"
-      }
+      },
+      "as_of": "2026-12-03"
     }
   ],
   "background": [
