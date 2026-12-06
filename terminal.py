@@ -5,8 +5,8 @@
 
 Nothing in the picture is typed by hand. Standard library only (the first command also needs curl and jq).
 
-- If the first command cannot run (no network, GitHub's rate limit), nothing is written: the old picture stays, with
-  its old date, and this script exits 2.
+- If the first command cannot run (no network, GitHub's rate limit), it is tried again every five minutes for half an
+  hour. If it still cannot run, nothing is written: the old picture stays, with its old date, and this script fails.
 - If the check runs and fails, the picture is redrawn WITH the failure, and the failure is reported to the workflow.
 """
 import os
@@ -33,14 +33,14 @@ def run(cmd: str) -> tuple[list[str], int]:
     return (res.stdout + res.stderr).rstrip("\n").split("\n"), res.returncode
 
 
-def lines(tries: int = 3) -> tuple[list[str], int]:
+def lines(tries: int = 7, wait: int = 300) -> tuple[list[str], int]:
     """Both commands with their output, and the exit code of the check."""
     for attempt in range(tries):
         api, rc = run(CURL)
         if rc == 0 and '"ghsa_id"' in "\n".join(api):
             break
         if attempt + 1 < tries:
-            time.sleep(20)
+            time.sleep(wait)
     else:
         raise SystemExit(f"The first command did not answer, so the picture was left as it was:\n{chr(10).join(api)}")
     check, check_rc = run(CHECK)
